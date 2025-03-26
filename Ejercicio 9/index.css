@@ -1,0 +1,24 @@
+
+@media screen and(min-width:769px) and(max-width:1024px){
+    body{
+        background-color: rgb(25, 204, 228);
+    }
+}
+
+@media screen and (min-width:480px){
+    body{
+        background-color: blue;
+    }
+}
+
+@media screen and(min-width:481px) and(max-width:768px){
+    body{
+        background-color: rgb(4, 77, 173);
+    }
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
